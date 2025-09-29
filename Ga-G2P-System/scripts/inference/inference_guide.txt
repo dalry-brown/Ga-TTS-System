@@ -1,0 +1,16 @@
+# Single sentence with punctuation
+python g2p_inference.py --text "Hello, world!"
+# Output: h ɛ l oʊ, w ɔ̀ r l d!
+
+# Ga text with quotes and punctuation
+python scripts/inference/g2p_inference.py --text 'Amos kɛɛ akɛ, "Yehowa miihũu tamɔ."'
+# Output preserves commas, quotes, and periods
+
+# Process file with punctuation
+python g2p_inference.py --input_file sentences.txt --output_file phonemes.txt
+
+# Disable punctuation handling (old behavior - treat as single word)
+python g2p_inference.py --text "hello,world" --no_punctuation
+
+# Interactive mode (now punctuation-aware)
+python g2p_inference.py --interactive

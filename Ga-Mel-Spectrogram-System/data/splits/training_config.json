@@ -1,0 +1,28 @@
+{
+  "dataset_info": {
+    "total_samples": 2182,
+    "train_samples": 1963,
+    "val_samples": 219,
+    "split_ratio": 0.8996333638863429
+  },
+  "data_stats": {
+    "min_duration": 2.53,
+    "max_duration": 43.26,
+    "mean_duration": 11.433917473255221,
+    "total_duration_hours": 6.2346611111111105,
+    "min_mel_frames": 203,
+    "max_mel_frames": 3461,
+    "mean_mel_frames": 915.22109016811
+  },
+  "vocabulary": {
+    "size": 71,
+    "phonemes": 65,
+    "special_tokens": 6
+  },
+  "mel_config": {
+    "mel_bins": 80,
+    "sample_rate": 24000,
+    "hop_length": 300,
+    "n_fft": 2048
+  }
+}

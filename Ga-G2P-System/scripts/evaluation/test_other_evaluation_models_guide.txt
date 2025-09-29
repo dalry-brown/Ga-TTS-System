@@ -1,0 +1,8 @@
+To test the normal/baseline model:
+python scripts/evaluation/evaluate_model.py
+
+To test the longer model:
+python scripts/evaluation/evaluate_model.py --model_path models/longer_training/final/G2P_best_model.pt --test_file data/splits/test.txt
+
+To test the larger model:
+python scripts/evaluation/evaluate_model.py --model_path models/larger_model/final/G2P_best_model.pt --test_file data/splits/test.txt

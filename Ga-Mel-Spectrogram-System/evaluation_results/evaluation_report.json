@@ -1,0 +1,129 @@
+{
+  "overall_metrics": {
+    "total_samples": 219,
+    "mean_mcd": 1.6543623208999634,
+    "std_mcd": 0.08043673634529114,
+    "mean_mse": 0.03822030872106552,
+    "mean_mae": 0.15629707276821136,
+    "mean_frame_error": 142.40182648401827,
+    "mean_spectral_conv": 0.5540610551834106
+  },
+  "duration_analysis": {
+    "(2.833, 8.226]": {
+      "count": 54,
+      "mean_mcd": 1.6589299440383911,
+      "mean_frame_error": 53.666666666666664
+    },
+    "(8.226, 13.592]": {
+      "count": 106,
+      "mean_mcd": 1.6544121503829956,
+      "mean_frame_error": 53.283018867924525
+    },
+    "(13.592, 18.958]": {
+      "count": 44,
+      "mean_mcd": 1.6498104333877563,
+      "mean_frame_error": 251.54545454545453
+    },
+    "(18.958, 24.324]": {
+      "count": 12,
+      "mean_mcd": 1.649964451789856,
+      "mean_frame_error": 675.0
+    },
+    "(24.324, 29.69]": {
+      "count": 3,
+      "mean_mcd": 1.6547549962997437,
+      "mean_frame_error": 1157.3333333333333
+    }
+  },
+  "phoneme_length_analysis": {
+    "(22.767, 69.6]": {
+      "count": 60,
+      "mean_mcd": 1.66543447971344,
+      "mean_mae": 0.15801267325878143
+    },
+    "(69.6, 116.2]": {
+      "count": 96,
+      "mean_mcd": 1.6517759561538696,
+      "mean_mae": 0.15608246624469757
+    },
+    "(116.2, 162.8]": {
+      "count": 49,
+      "mean_mcd": 1.646986484527588,
+      "mean_mae": 0.15504135191440582
+    },
+    "(162.8, 209.4]": {
+      "count": 12,
+      "mean_mcd": 1.647294044494629,
+      "mean_mae": 0.1546359807252884
+    },
+    "(209.4, 256.0]": {
+      "count": 2,
+      "mean_mcd": 1.6694766283035278,
+      "mean_mae": 0.1558607667684555
+    }
+  },
+  "best_samples": [
+    {
+      "sample_id": "ga_sample_00893",
+      "text": "K\u025bk\u025b ni Rebeka k\u025b\u025b Isak ak\u025b, \u201cEsau \u014bam\u025bi Hityei l\u025b eh\u00e3 mije\u014bshihil\u025b eje mitsine. K\u025bji Yakob hu aaa\u014b\u0254 shikp\u0254\u014b n\u025b\u025b n\u0254 Hityei n\u025b\u025b eko ak\u025b e\u014ba tam\u0254 m\u025bn\u025b\u025bm\u025bi l\u025b, no l\u025b fa\u014b n\u0254 ni migbo mo\u014b.\u201d",
+      "mcd": 1.4553885459899902,
+      "frame_error": 445
+    },
+    {
+      "sample_id": "ga_sample_00006",
+      "text": "No hew\u0254 l\u025b, mibama Gaza ma\u014b l\u025b he gbogbo l\u025b naa la, ni ebaash\u00e3 ma\u014b l\u025b mli m\u0254ji l\u025b f\u025b\u025b.",
+      "mcd": 1.4820623397827148,
+      "frame_error": 51
+    },
+    {
+      "sample_id": "ga_sample_00865",
+      "text": "K\u025bk\u025b ni ek\u025b niyenii k\u025b \u014b\u0254\u0254m\u0254 l\u025b k\u025b aboloo ni esh\u00e3 l\u025b wo ebi Yakob d\u025b\u014b.",
+      "mcd": 1.4923583269119263,
+      "frame_error": 48
+    },
+    {
+      "sample_id": "ga_sample_00601",
+      "text": "Shi b\u0254foi l\u025b kp\u00e3 am\u025bnine mli, ni am\u025bsha Lot k\u025bba am\u025b\u014b\u0254\u0254 y\u025b sh\u0129a l\u025b mli, ni am\u025b\u014ba shinaa l\u025b.",
+      "mcd": 1.5111786127090454,
+      "frame_error": 22
+    },
+    {
+      "sample_id": "ga_sample_00470",
+      "text": "Mah\u00e3 oshwiei afa tam\u0254 shikp\u0254\u014b mlu, ni k\u025bji m\u0254 ko aaany\u025b shikp\u0254\u014b mlu akane l\u025b, bel\u025b aaany\u025b oshwiei l\u025b hu akane.",
+      "mcd": 1.513405442237854,
+      "frame_error": 53
+    }
+  ],
+  "worst_samples": [
+    {
+      "sample_id": "ga_sample_01628",
+      "text": "\u201cW\u0254t\u0254\u0303, ni w\u0254tse atua, ni, Ny\u0254\u014bm\u0254, ok\u025bfako w\u0254.",
+      "mcd": 1.9792134761810303,
+      "frame_error": 95
+    },
+    {
+      "sample_id": "ga_sample_00702",
+      "text": "k\u025b Kesed k\u025b Hazo k\u025b Pildash k\u025b Yidlaf k\u025b Betuel.",
+      "mcd": 1.8985397815704346,
+      "frame_error": 56
+    },
+    {
+      "sample_id": "ga_sample_02113",
+      "text": "Nakai gbi l\u025b n\u0254 l\u025b f\u025b\u0303i ye\u014b, ni afua hu wo\u014b.",
+      "mcd": 1.889361023902893,
+      "frame_error": 69
+    },
+    {
+      "sample_id": "ga_sample_01461",
+      "text": "K\u025b am\u025bmiiba l\u025b, maji ahe kpokpo\u0254, ni hi\u025bia\u014b f\u025b\u025b shale\u0254.",
+      "mcd": 1.882763147354126,
+      "frame_error": 28
+    },
+    {
+      "sample_id": "ga_sample_01199",
+      "text": "Ok\u025b mlila shi shi k\u025bts\u0254\u0303 shikp\u0254\u014b l\u025b n\u0254, ni onaanaa majimaji l\u025b an\u0254 k\u025bho y\u025b mlifu naa.",
+      "mcd": 1.8782637119293213,
+      "frame_error": 137
+    }
+  ]
+}
